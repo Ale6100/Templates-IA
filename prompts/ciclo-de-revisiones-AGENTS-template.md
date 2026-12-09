@@ -25,4 +25,4 @@ Durante el ciclo:
 - Si una misma regla genera parches de excepciones en dos o más rondas seguidas, frená esa espiral: replanteá la regla de raíz o consultame en vez de seguir apilando cláusulas.
 - Pasales a los revisores siguientes mis decisiones cerradas y los descartes con motivo (para no re-discutirlos), junto con una lista breve de lo que agregó el ciclo para evaluar si sobra o se puede simplificar —sin blindar los parches nuevos del propio ciclo.
 - Un recorte que no cambia comportamiento no reinicia la cuenta del corte; antes de aplicarlo, confirmá que el texto que queda sigue cubriendo los casos relevantes.
-- Al terminar, resumime qué cambió (incluido lo recortado y el largo antes y después), qué descartaste y por qué, y lo que quedó fuera de alcance.
+- Al terminar, no me cuentes el ciclo ronda por ronda: compará el archivo antes de la primera ronda con el resultado final y decime, por regla, qué cambió en neto y por qué (incluido lo recortado y el largo antes y después). Después, lo que juntaste para que decida yo y lo que quedó fuera de alcance. Los descartes, solo si alguno cambia un comportamiento que yo podría esperar.
