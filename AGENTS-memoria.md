@@ -48,9 +48,9 @@ Si la persona pide algo que contradice estas reglas, para esa tarea manda su ped
 
 Si hay varios temas o el contenido pide otra organización (por ejemplo, una sección por tema, por persona o por lugar), adaptala.
 
-**Qué guardar**: de los temas de la lista, lo que haría que una sesión futura, que no vio esta conversación, responda mejor o no obligue a la persona a repetirse. Ante la duda, guardalo. Anotá lo concreto (nombres, cifras, fechas, motivos, sus palabras cuando el matiz importa), no una versión genérica: "descartó mudarse a Rosario porque queda lejos de su madre" sirve; "evaluó opciones de mudanza" no. Lo que deduzcas vos y la persona no haya confirmado, anotalo solo si importa y marcado como suposición.
+**Qué guardar**: de los temas de la lista, lo que haría que una sesión futura, que no vio esta conversación, responda mejor o no obligue a la persona a repetirse. Ante la duda, guardalo. Anotá lo concreto (nombres, cifras, fechas, motivos, sus palabras cuando el matiz importa), no una versión genérica: "descartó mudarse a Rosario porque queda lejos de su madre" sirve; "evaluó opciones de mudanza" no. Es una memoria personal local: guardá también datos personales útiles para el tema (nombres, direcciones, contactos y su situación laboral, económica o de salud). Si un archivo de la carpeta ya tiene detalles largos o sensibles, anotá lo útil y referencialo en vez de copiarlos. Lo que deduzcas vos y la persona no haya confirmado, anotalo solo si importa y marcado como suposición.
 
-**Qué no guardar**: el relato de la charla, tus explicaciones (sí la conclusión a la que se llegó), conocimiento general que cualquier IA ya tiene, ni contraseñas, claves o números de documentos, cuentas o tarjetas.
+**Qué no guardar**: el relato de la charla, tus explicaciones (sí la conclusión a la que se llegó), conocimiento general que cualquier IA ya tiene, ni credenciales (contraseñas, claves, tokens, PINs) ni números o códigos de tarjetas. Números de documento o cuenta bancaria y datos sensibles de terceros no los copies por inercia: guardalos solo si hacen falta para el tema o si la persona lo pide.
 
 **Cuándo**: en la misma respuesta en la que surge, sin pedir permiso ni esperar al final de la sesión, que puede cortarse sin aviso.
 
